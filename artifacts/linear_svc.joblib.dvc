@@ -1,0 +1,5 @@
+outs:
+- md5: 76b7bd5f73e4d468ba064d136b297be6
+  size: 1281648
+  hash: md5
+  path: linear_svc.joblib

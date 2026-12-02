@@ -1,0 +1,21 @@
+
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: review-intelligence-api
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: review-intelligence-api
+  template:
+    metadata:
+      labels:
+        app: review-intelligence-api
+    spec:
+      containers:
+        - name: api
+          image: review-intelligence-api:latest
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 8000

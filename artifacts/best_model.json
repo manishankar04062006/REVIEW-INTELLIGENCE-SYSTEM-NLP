@@ -1,0 +1,5 @@
+{
+    "model": "linear_svc",
+    "path": "artifacts/linear_svc.joblib",
+    "selection_metric": "macro_f1"
+}

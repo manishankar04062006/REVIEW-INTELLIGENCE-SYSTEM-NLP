@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+pydantic
+pandas
+scikit-learn
+nltk
+mlflow
+dvc
+httpx
+pytest
+streamlit
+prometheus-fastapi-instrumentator
+plotly

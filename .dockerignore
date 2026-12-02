@@ -1,0 +1,13 @@
+
+.git
+.github
+.conda
+.venv
+__pycache__
+.pytest_cache
+*.pyc
+*.pyo
+.env
+.env.*
+dvc-storage/
+.dvc/cache

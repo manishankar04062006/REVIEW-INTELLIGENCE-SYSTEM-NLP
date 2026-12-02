@@ -1,0 +1,15 @@
+
+project:
+  name: review-intelligence-mlops
+  random_state: 42
+
+data:
+  raw_path: data/raw/reviews.csv
+  processed_path: data/processed/reviews_processed.csv
+  test_size: 0.2
+
+model:
+  max_features: 20000
+  ngram_min: 1
+  ngram_max: 2
+  c: 1.0

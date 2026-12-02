@@ -1,0 +1,5 @@
+outs:
+- md5: 35c0ceee36a8b347540174f8cbf6b9bc
+  size: 1493453
+  hash: md5
+  path: price_cleaned_file.csv

@@ -1,0 +1,5 @@
+outs:
+- md5: 222c343a1ac1c8d3d5c137d4e7299969
+  size: 1761689
+  hash: md5
+  path: multinomial_nb.joblib
